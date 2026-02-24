@@ -1,0 +1,66 @@
+*{
+    margin: 7px;
+}
+body{
+    background-color: yellow;
+}
+.padre{
+    background-color: brown;
+    padding: 15px;
+    margin: 5px; ;
+}
+.titulo{
+    background-color: blueviolet;
+}
+.menu{
+    background-color: palevioletred;
+}
+.contenido{
+    background-color: wheat;
+    width: auto;
+    height: 450px;
+    padding: 20px;
+
+}
+.pie{
+    background-color: peru;
+}
+.c1{
+    background-color: rgb(255, 0, 0);
+    width:500px ;
+    height: 200px;
+    padding: 20px;
+    margin: auto;
+
+}
+.c2{
+    background-color: rgb(205, 228, 5);
+    width:470px ;
+    height: 180px;
+    padding: 6px;
+}
+.c3{
+    background-color: rgb(33, 223, 43);
+    width:450px ;
+    height: 150px;
+
+}
+
+.c4{
+    background-color:blue;
+    width:100px ;
+    height: 50px;
+    position: absolute;
+    padding: 10px;
+    top: 200px;
+    left: 250px;
+}
+.c5{
+    background-color: blue;
+    width:100px ;
+    height: 50px;
+    position: absolute;
+    padding: 10px;
+    top: 100px;
+    right: 50px;
+}
